@@ -1,0 +1,7 @@
+{
+  "api_key": "YOUR_API_KEY_HERE",
+  "server_url": "https://agentic-trading-bot-production.up.railway.app",
+  "ib_host": "127.0.0.1",
+  "ib_port": 7497,
+  "paper_trading": true
+}
